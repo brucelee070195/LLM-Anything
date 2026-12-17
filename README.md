@@ -293,6 +293,9 @@ premium-sponsors (reserved for $100/mth sponsors who request to be called out he
 Copyright © 2026 [Mintplex Labs][profile-link]. <br />
 This project is [MIT](./LICENSE) licensed.
 
+Discord
+[Connect with me on Discord](https://discord.com/users/bruce00874_33956)
+
 <!-- LINK GROUP -->
 
 [back-to-top]: https://img.shields.io/badge/-BACK_TO_TOP-222628?style=flat-square
